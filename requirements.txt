@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pyngrok
+nest-asyncio
+torch
+transformers
+bitsandbytes
+accelerate
+gradio
+requests
+pydantic
